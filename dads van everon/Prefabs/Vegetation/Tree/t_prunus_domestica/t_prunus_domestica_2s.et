@@ -1,0 +1,10 @@
+Tree : "{9F68360F03AB0FD2}Prefabs/Vegetation/Tree/t_prunus_domestica/t_prunus_domestica_base.et" {
+ ID "0F2AA6B42CA78628"
+ components {
+  MeshObject "{73B3A8279333CB00}" {
+   LODFactors {
+    200 80 60 50 30
+   }
+  }
+ }
+}

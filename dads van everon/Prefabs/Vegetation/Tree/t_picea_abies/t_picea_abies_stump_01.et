@@ -1,0 +1,10 @@
+Tree : "{388AE316D09D0680}Prefabs/Vegetation/Core/Tree_Base.et" {
+ ID "6EDAE75786564710"
+ components {
+  MeshObject "{3E4AE72C9BAC5F5A}" {
+   LODFactors {
+    120 80 60 40 30
+   }
+  }
+ }
+}

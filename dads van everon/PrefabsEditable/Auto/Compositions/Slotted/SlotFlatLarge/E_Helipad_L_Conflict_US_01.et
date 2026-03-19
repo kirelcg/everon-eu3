@@ -1,0 +1,8 @@
+GenericEntity : "{A13F6A7F82DF031C}Prefabs/Compositions/Slotted/SlotFlatLarge/Helipad_L_Conflict_US_01.et" {
+ ID "5282DCB5DFC8538F"
+ components {
+  EE_PrefabLimitComponent "{685D74761799F9A7}" {
+   m_iMaxInstances 10
+  }
+ }
+}

@@ -1,0 +1,10 @@
+Tree : "{DC8C1B19C5E6037B}Prefabs/Vegetation/Tree/t_betula_pendula/t_betula_pendula_base.et" {
+ ID "0F2AA6B42CA78628"
+ components {
+  MeshObject "{0F2AA6B47AED0447}" {
+   LODFactors {
+    120 80 60 40 30
+   }
+  }
+ }
+}

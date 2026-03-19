@@ -1,0 +1,10 @@
+Tree : "{4C2658053472F98B}Prefabs/Vegetation/Tree/t_malus_domestica/t_malus_domestica_base.et" {
+ ID "27132768B0952045"
+ components {
+  MeshObject "{02E2273E851D0152}" {
+   LODFactors {
+    120 80 60 40
+   }
+  }
+ }
+}

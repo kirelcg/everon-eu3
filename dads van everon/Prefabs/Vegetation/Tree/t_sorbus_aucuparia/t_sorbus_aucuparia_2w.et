@@ -1,0 +1,10 @@
+Tree : "{8048F498E352CA14}Prefabs/Vegetation/Tree/t_sorbus_aucuparia/t_sorbus_aucuparia_base.et" {
+ ID "0F2AA6B42CA78628"
+ components {
+  MeshObject "{364AA82A98164AC6}" {
+   LODFactors {
+    150 80 60 30
+   }
+  }
+ }
+}

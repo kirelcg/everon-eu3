@@ -1,0 +1,14 @@
+GenericEntity : "{6E9190BC2713551D}Prefabs/Compositions/Slotted/BuildableComposition_Base.et" {
+ ID "5282DCB5DFC8538F"
+ components {
+  SCR_ScenarioFrameworkArea "{6709362DEBF4B108}" {
+   m_aActivationActions {
+    EE_ScenarioFrameworkActionTimer "{6709362DEC2D5A0B}" {
+     m_fTimerDuration 60
+     m_sTimerTitle "NO ATTACKING PURPLE "
+     m_sTimerName "NO ATTACKING PURPLE "
+    }
+   }
+  }
+ }
+}

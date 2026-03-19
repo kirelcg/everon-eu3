@@ -1,0 +1,311 @@
+$grp GenericEntity : "{27941CDF3E7E1A5F}Prefabs/MP/Campaign/CampaignRemnantsSupplyDepot.et" {
+ {
+  components {
+   SCR_CampaignSuppliesComponent "{59F288D533FE66DD}" {
+    m_iSupplies 80000
+    m_iSuppliesMax 80000
+   }
+  }
+  coords 4978.303 24.974 9976.688
+ }
+ {
+  components {
+   SCR_CampaignSuppliesComponent "{59F288D533FE66DD}" {
+    m_iSupplies 80000
+    m_iSuppliesMax 80000
+   }
+  }
+  coords 4537.446 156.037 6889.548
+ }
+ {
+  components {
+   SCR_CampaignSuppliesComponent "{59F288D533FE66DD}" {
+    m_iSupplies 80000
+    m_iSuppliesMax 80000
+   }
+  }
+  coords 4185.607 95.535 5374.388
+ }
+ {
+  components {
+   SCR_CampaignSuppliesComponent "{59F288D533FE66DD}" {
+    m_iSupplies 80000
+    m_iSuppliesMax 80000
+   }
+  }
+  coords 3071.599 118.468 5239.09
+ }
+ {
+  components {
+   SCR_CampaignSuppliesComponent "{59F288D533FE66DD}" {
+    m_iSupplies 80000
+    m_iSuppliesMax 80000
+   }
+  }
+  coords 3110.481 118.734 5217.86
+ }
+ {
+  components {
+   SCR_CampaignSuppliesComponent "{59F288D533FE66DD}" {
+    m_iSupplies 80000
+    m_iSuppliesMax 80000
+   }
+  }
+  coords 6472.058 162.2 6506.846
+ }
+ {
+  components {
+   SCR_CampaignSuppliesComponent "{59F288D533FE66DD}" {
+    m_iSupplies 80000
+    m_iSuppliesMax 80000
+   }
+  }
+  coords 6213.649 108.372 5093.25
+ }
+ {
+  components {
+   SCR_CampaignSuppliesComponent "{59F288D533FE66DD}" {
+    m_iSupplies 80000
+    m_iSuppliesMax 80000
+   }
+  }
+  coords 9221.762 61.934 1962.867
+ }
+}
+$grp GenericEntity : "{84E20771F4BDA320}PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyCache_S_FIA_02.et" {
+ {
+  coords 4988.472 25.271 9974.282
+ }
+ {
+  coords 4989.529 25.243 9963.816
+  {
+   GenericEntity {
+    ID "5D1ED92FEF2D28E2"
+    components {
+     SCR_CampaignSuppliesComponent "{67091CF1547C0069}" {
+      m_iSupplies 20000
+      m_fOperationalRadius 60.2
+      m_bIsStandaloneDepot 1
+     }
+    }
+   }
+  }
+ }
+ {
+  components {
+   SCR_CampaignSuppliesComponent "{67091CF0FAD812AC}" {
+    m_iSupplies 20000
+    m_fOperationalRadius 43
+    m_bIsStandaloneDepot 1
+   }
+  }
+  coords 4988.61 25.29 9950.639
+ }
+ {
+  coords 4997.883 25.375 9973.702
+ }
+ {
+  coords 4989.694 25.719 9931.751
+ }
+ {
+  components {
+   MapDescriptorComponent "{66F57D1D1FEC5D73}" {
+    DisplayName "Supplies"
+   }
+  }
+  coords 4543.363 156.167 6874.018
+ }
+ {
+  coords 4543.259 156.176 6878.047
+ }
+ {
+  coords 4543.31 156.187 6881.879
+ }
+ {
+  components {
+   MapDescriptorComponent "{66F57D1D1FEC5D73}" {
+    DisplayName "Supplies"
+   }
+  }
+  coords 5326.031 80.5 6304.259
+  {
+   GenericEntity {
+    ID "5D1ED92FEF2D28E2"
+    components {
+     SCR_CampaignSuppliesComponent "{67091CF14D4A2954}" {
+      m_iSupplies 20000
+      m_fOperationalRadius 34.9
+      m_bIsStandaloneDepot 1
+     }
+    }
+   }
+  }
+ }
+ {
+  components {
+   MapDescriptorComponent "{66F57D1D1FEC5D73}" {
+    DisplayName "Supplies"
+   }
+  }
+  coords 4883.333 52.599 5719.024
+  {
+   GenericEntity {
+    ID "5D1ED92FEF2D28E2"
+    components {
+     SCR_CampaignSuppliesComponent "{67091CF0936D87C9}" {
+      m_iSupplies 20000
+      m_bIsStandaloneDepot 1
+     }
+    }
+   }
+  }
+ }
+ {
+  components {
+   MapDescriptorComponent "{66F57D1D1FEC5D73}" {
+    DisplayName "Supplies"
+   }
+  }
+  coords 4176.861 95.313 5367.152
+  {
+   GenericEntity {
+    ID "5D1ED92FEF2D28E2"
+    components {
+     SCR_CampaignSuppliesComponent "{67091CF09E2C7A66}" {
+      m_iSupplies 15000
+      m_bIsStandaloneDepot 1
+     }
+    }
+   }
+  }
+ }
+ {
+  components {
+   MapDescriptorComponent "{66F57D1D1FEC5D73}" {
+    DisplayName "Supplies"
+   }
+  }
+  coords 2954.276 108.365 6157.659
+  {
+   GenericEntity {
+    ID "5D1ED92FEF2D28E2"
+    components {
+     SCR_CampaignSuppliesComponent "{67091CF0884F4CE4}" {
+      m_iSupplies 20000
+      m_fOperationalRadius 31.8
+      m_bIsStandaloneDepot 1
+     }
+    }
+   }
+  }
+ }
+ {
+  components {
+   MapDescriptorComponent "{66F57D1D1FEC5D73}" {
+    DisplayName "Supplies"
+   }
+  }
+  coords 3066.972 118.406 5251.268
+  {
+   GenericEntity {
+    ID "5D1ED92FEF2D28E2"
+    components {
+     SCR_CampaignSuppliesComponent "{67091CF0BBC94770}" {
+      m_iSupplies 20000
+      m_fOperationalRadius 47.2
+      m_bIsStandaloneDepot 1
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 3071.736 118.406 5253.262
+ }
+ {
+  coords 3077.166 118.469 5257.463
+ }
+ {
+  coords 3091.013 117.788 5193.494
+ }
+ {
+  coords 3109.431 118.623 5210.157
+ }
+ {
+  coords 3127.737 119.316 5233.104
+ }
+ {
+  components {
+   MapDescriptorComponent "{66F57D1D1FEC5D73}" {
+    DisplayName "Supplies"
+   }
+  }
+  coords 6219.431 108.329 5103.961
+  {
+   GenericEntity {
+    ID "5D1ED92FEF2D28E2"
+    components {
+     SCR_CampaignSuppliesComponent "{67091CF0ABB76552}" {
+      m_iSupplies 15000
+      m_fOperationalRadius 27.7
+      m_bIsStandaloneDepot 1
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 6229.486 107.728 5096.369
+ }
+ {
+  coords 6240.748 106.826 5090.094
+ }
+ {
+  components {
+   MapDescriptorComponent "{66F57D1D1FEC5D73}" {
+    DisplayName "Supplies"
+   }
+  }
+  coords 6456.332 162.471 6503.27
+ }
+ {
+  coords 6418.205 161.453 6461.597
+ }
+ {
+  coords 6433.144 161.938 6468.033
+ }
+ {
+  coords 6501.261 161.824 6493.71
+ }
+ {
+  coords 6495.831 161.969 6510.855
+  {
+   GenericEntity {
+    ID "5D1ED92FEF2D28E2"
+    components {
+     SCR_CampaignSuppliesComponent "{67091CF0D96C6822}" {
+      m_iSupplies 20000
+      m_fOperationalRadius 43.4
+      m_bIsStandaloneDepot 1
+     }
+    }
+   }
+  }
+ }
+ {
+  components {
+   SCR_CampaignSuppliesComponent "{67091CF0C90D4176}" {
+    m_iSupplies 20000
+    m_fOperationalRadius 48.8
+    m_bIsStandaloneDepot 1
+   }
+  }
+  coords 9240.076 58.248 1940.203
+ }
+ {
+  coords 9226.149 60.983 1953.405
+ }
+ {
+  coords 9209.997 64.308 1964.036
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{BE9AA0B68D5AE165}Prefabs/Vegetation/Tree/t_pinus_sylvestris/t_pinus_sylvestris_1f.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

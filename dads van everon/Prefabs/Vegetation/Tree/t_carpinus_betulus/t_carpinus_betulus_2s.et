@@ -1,0 +1,10 @@
+Tree : "{E654FA522FE59C67}Prefabs/Vegetation/Tree/t_carpinus_betulus/t_carpinus_betulus_base.et" {
+ ID "0F2AA6B42CA78628"
+ components {
+  MeshObject "{73B3A8278EC9D71C}" {
+   LODFactors {
+    120 80 60 40
+   }
+  }
+ }
+}

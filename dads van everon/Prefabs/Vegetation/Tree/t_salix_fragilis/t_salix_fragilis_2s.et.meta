@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{CDBD2F38C30226E6}Prefabs/Vegetation/Tree/t_salix_fragilis/t_salix_fragilis_2s.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,10 @@
+Tree : "{DCFDFDD029B27AC4}Prefabs/Vegetation/Tree/t_alnus_glutinosa/t_alnus_glutinosa_base.et" {
+ ID "0F2AA6B42CA78628"
+ components {
+  MeshObject "{50CC6EB5658E4D4D}" {
+   LODFactors {
+    120 80 60 40 30
+   }
+  }
+ }
+}

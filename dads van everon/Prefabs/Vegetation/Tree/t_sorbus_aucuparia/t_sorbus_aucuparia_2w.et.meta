@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{FB356B860295F6A8}Prefabs/Vegetation/Tree/t_sorbus_aucuparia/t_sorbus_aucuparia_2w.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

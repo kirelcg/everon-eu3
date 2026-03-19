@@ -1,0 +1,10 @@
+Tree : "{5B8F68FDB70611C1}Prefabs/Vegetation/Tree/t_picea_abies/t_picea_abies_base.et" {
+ ID "0F2AA6B42CA78628"
+ components {
+  MeshObject "{73B3A8278EC9D71C}" {
+   LODFactors {
+    120 80 60
+   }
+  }
+ }
+}

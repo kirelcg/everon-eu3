@@ -1,0 +1,10 @@
+Tree : "{DF9A6494A3B6231C}Prefabs/Vegetation/Tree/t_salix_fragilis/t_salix_fragilis_base.et" {
+ ID "50868BB1345DD00F"
+ components {
+  MeshObject "{02E2273E851D0152}" {
+   LODFactors {
+    120 80 60 40
+   }
+  }
+ }
+}

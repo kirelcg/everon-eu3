@@ -1,0 +1,2083 @@
+$grp GenericEntity : "{1391CE8C0E255636}Prefabs/Systems/MilitaryBase/ConflictMilitaryBase.et" {
+ farm {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Farm"
+    m_sBaseNameUpper "FARM"
+    m_sMapLocationName "Farm"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 6644.591 109.608 5868.29
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ figari {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Figari"
+    m_sBaseNameUpper "FIGARI"
+    m_sMapLocationName "Figari"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 5272.791 63.085 5347.893
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ Montignac {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2150
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Montignac"
+    m_sBaseNameUpper "MONTIGNAC"
+    m_sMapLocationName "Montignac"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 5114.612 176.636 6997
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ hos {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2150
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Miltary Hospital"
+    m_sBaseNameUpper "MILTARY HOSPITAL"
+    m_sMapLocationName "Miltary Hospital"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 3903.078 15.329 8442.433
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ DUEX {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "EntreDeux"
+    m_sBaseNameUpper "ENTREDUEX"
+    m_sMapLocationName "EntreDeux"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 5992.64 217.757 7186.851
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ Villeneuf {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Villeneuf"
+    m_sBaseNameUpper "VILLENEUF"
+    m_sMapLocationName "Villeneuf"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 2838.751 86.364 6341.781
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ choatian {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Coastal Chotain"
+    m_sBaseNameUpper "COASTAL CHOTAIN"
+    m_sMapLocationName "Coastal Chotain"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 7474.883 7.711 6701.827
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ morton {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2625
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Morton"
+    m_sBaseNameUpper "MORTON"
+    m_sMapLocationName "Morton"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 4978.317 2.187 3871.984
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ hill {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "CalvaryHill"
+    m_sBaseNameUpper "CALVARYHILL"
+    m_sMapLocationName "CalvaryHill"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 3533.661 179.254 5850.446
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ north {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Mil North"
+    m_sBaseNameUpper "MIL NORTH"
+    m_sMapLocationName "Mil North"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 7626.855 12.906 8131.795
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ bravo {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Staging Area Bravo"
+    m_sBaseNameUpper "STAGING AREA BRAVO"
+    m_sMapLocationName "Staging Area Bravo"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 5473.715 1.216 8707.554
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ Gravette {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Gravette"
+    m_sBaseNameUpper "Gravette"
+    m_sMapLocationName "Gravette"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 4078.105 36.548 7889.466
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ Harbour {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Harbour"
+    m_sBaseNameUpper "HARBOUR"
+    m_sMapLocationName "Harbour"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 4312.968 1.125 9514.127
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ laruns {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 1400
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Laruns"
+    m_sBaseNameUpper "Laruns"
+    m_sMapLocationName "Laruns"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 7589.719 80.683 5497.928
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ lemoule {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "LeMoule"
+    m_sBaseNameUpper "LeMoule"
+    m_sMapLocationName "LeMoule"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 2669.207 93.877 5379.338
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ Power {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "PowerPlant"
+    m_sBaseNameUpper "POWERPLANT"
+    m_sMapLocationName "PowerPlant"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 5800.397 7.967 9738.502
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ wolf {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Wolf Hill"
+    m_sBaseNameUpper "WOLF HILL"
+    m_sMapLocationName "Wolf Hill"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 3840.856 161.407 4300.169
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+ lem {
+  components {
+   SCR_CampaignMilitaryBaseMapDescriptorComponent "{5C669672B19BFE5A}" {
+    MainType "Radio/ Tower"
+    m_GraphLinesData SCR_GraphLinesData "{608EC5B60F83339D}" {
+    }
+   }
+   SCR_CampaignSeizingComponent "{5C66967235FBEEA3}" {
+    m_iRadius 50
+    m_fMaximumSeizingTime 60
+    m_fMinimumSeizingTime 5
+    m_iMaximumSeizingCharacters 12
+    m_fRespawnCooldownPeriod 20
+    m_bGradualTimerReset 1
+    m_bIgnoreNonPlayableAttackers 1
+    m_bCapturingRequiresPlayer 1
+    m_bShowNotifications 0
+    m_fExtraTimePerService 45
+   }
+   SCR_CampaignSuppliesComponent "{5C6696724F524DA2}" {
+    m_iSuppliesMax 20000
+   }
+   SCR_CoverageRadioComponent "{5C669673C2A82A2B}" {
+    Transceivers {
+     RelayTransceiver "{5C669673E8C94083}" {
+      "Transmitting Range" 2000
+     }
+    }
+    m_bIsSource 1
+   }
+   SCR_EditableSystemComponent "{5B0AB14FBD96A524}" {
+    m_EntityType SYSTEM
+    m_UIInfo SCR_EditableDescriptorUIInfo "{5B0AB14FA66FFA19}" {
+     Name "#AR-MapLocation_MilitaryBase"
+     Icon "{DD5F23CBB1731598}UI/Textures/Editor/EditableEntities/Systems/EditableEntity_System_Base.edds"
+    }
+    m_EntityInteraction SCR_EditableEntityInteraction "{5B0AB14FB9A2CBAF}" {
+    }
+    m_bAutoRegister ALWAYS
+    m_Flags 2052
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{5AFC9B0FB2E4AF40}" {
+    m_fHeight 30
+    m_vResolution 48
+    m_Material "{E65E61D1541003E2}Assets/Editor/VirtualArea/VirtualArea.emat"
+   }
+   SCR_ResourceComponent "{5D587B89D3599C99}" {
+    m_aConsumers {
+     SCR_ResourceConsumer "{5D587B89CC7DB94C}" {
+      m_sDebugName "Free Building Consumer"
+      m_eResourceRights ALL
+      m_eGeneratorIdentifier DEFAULT
+      m_fResourceRange 100
+      m_fBuyMultiplier 1
+      m_fSellMultiplier 1
+      m_ContainerQueue SCR_ResourceConsumerContainerQueue "{5EB49EFB7D36911D}" {
+       m_StoragePolicies {
+        SCR_ResourceConsumerStoragePolicy "{5EB49EFC8DB7F1B2}" {
+         m_StorageQueue SCR_ResourceConsumerContainerStorageQueueExtended "{5EB49EFC86BA84D5}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+     }
+    }
+    m_aGenerators {
+     SCR_ResourceGenerator "{5D587B8946012988}" {
+      m_sDebugName "Free Building Generator"
+      m_eResourceRights ALL
+      m_fStorageRange 100
+      m_ContainerQueue SCR_ResourceGeneratorContainerQueue "{5D587B897464DC74}" {
+       m_StoragePolicies {
+        SCR_ResourceGeneratorStoragePolicy "{5D587B8960E7515A}" {
+         m_StorageQueue SCR_ResourceGeneratorContainerStorageQueueExtended "{5D587B89639BE45C}" {
+         }
+         m_eStorageType STORED
+        }
+       }
+      }
+      m_aActions {
+       SCR_ResourceGeneratorActionDropContainers "{5D587B891A968B0C}" {
+       }
+      }
+     }
+    }
+    m_eDebugVisualizationFlags 5
+   }
+   SCR_CampaignMilitaryBaseComponent "{5AFC974A70234D1C}" {
+    m_bIsControlPoint 1
+    m_sBaseName "Lementin"
+    m_sBaseNameUpper "LAMENTIN"
+    m_sMapLocationName "Lementin"
+    m_bIsResupplyTaskCreationEnabled 0
+    m_iRegularSuppliesIncomeBase 0
+   }
+   RplComponent "{5AFC974A38A7A22A}" {
+    Streamable Disabled
+   }
+  }
+  coords 1073.548 2.779 6040.597
+  {
+   CommentEntity {
+    coords 0 1 0
+    m_Comment "ConflictMilitaryBase: "\
+    "At least two bases need \"Can be HQ\" param checked. Place bases and control points wherever you wish."
+    m_Color 0 0 0
+    m_FaceCamera 1
+    m_TextBackground 1
+    m_BackgroundColor 1 0.6 0
+    m_BackgroundTransparency 0
+   }
+  }
+ }
+}
+GenericEntity : "{525C793E1943EA06}Prefabs/Compositions/Slotted/SlotFlatLarge/Helipad_L_Conflict_USSR_01.et" {
+ coords 5479.132 1.41 8729.197
+}
+$grp GameEntity : "{E4CC81B24CC91AB3}Prefabs/Props/Commercial/Billboards/Billboard_Base.et" {
+ {
+  coords 10167.251 2.857 1562.188
+  angles 0 -166.066 0
+ }
+ {
+  coords 10112.225 2.496 1526.203
+  angles 0 -75.751 0
+ }
+ {
+  coords 10141.304 2.525 1460.03
+  angles 0 16.238 0
+ }
+ {
+  coords 4805.196 23.222 12064.147
+  angles 0 4.023 0
+ }
+ {
+  coords 4749.276 24.538 11994.261
+  angles 0 -92.452 0
+ }
+ {
+  coords 4864.776 27.437 11999.15
+  angles 0 -88.58 0
+ }
+}

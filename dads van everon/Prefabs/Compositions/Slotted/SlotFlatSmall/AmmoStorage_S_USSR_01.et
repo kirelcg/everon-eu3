@@ -1,0 +1,8 @@
+GenericEntity : "{6E9190BC2713551D}Prefabs/Compositions/Slotted/BuildableComposition_Base.et" {
+ ID "5282DCB5DFC8538F"
+ components {
+  EE_PrefabLimitComponent "{685D7476DC8B0F71}" {
+   m_iMaxInstances 15
+  }
+ }
+}

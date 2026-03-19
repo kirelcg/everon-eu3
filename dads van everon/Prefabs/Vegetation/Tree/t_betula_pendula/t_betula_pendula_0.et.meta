@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{8BA7A8FFB5228FA4}Prefabs/Vegetation/Tree/t_betula_pendula/t_betula_pendula_0.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

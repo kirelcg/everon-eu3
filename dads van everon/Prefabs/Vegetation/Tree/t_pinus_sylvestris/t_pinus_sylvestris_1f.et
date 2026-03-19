@@ -1,0 +1,10 @@
+Tree : "{F2780B51D32DE9D9}Prefabs/Vegetation/Tree/t_pinus_sylvestris/t_pinus_sylvestris_base.et" {
+ ID "5248B0CAA82E4350"
+ components {
+  MeshObject "{4979E70186ADB8BA}" {
+   LODFactors {
+    120 80 60 30
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+Tree : "{9A365FAA92F1EE0F}Prefabs/Vegetation/Tree/t_tilia_cordata/t_tilia_cordata_base.et" {
+ ID "2D5A6755A1BC8F3D"
+ components {
+  MeshObject "{58B1A74EAF77808D}" {
+   LODFactors {
+    120 80 60 40 30
+   }
+  }
+ }
+}
